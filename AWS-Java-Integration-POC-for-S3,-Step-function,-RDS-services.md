@@ -5,7 +5,7 @@ Welcome to the aws-poc wiki!
 - Update your AWS Credentials in local .aws/credentials file
 Ref: http://docs.aws.amazon.com/java-sdk/latest/developer-guide/setup-credentials.html
 
-- As part of this POC, we discuss on performing few S3 operations, Step function operations, RDS SQL operations using Java SDK. So, setup S3 bucket, Step function and RDS database as pre-requisites
+- As part of this AWS - Java Integartion POC, we discuss on performing few S3 operations, Step function operations, RDS SQL operations using Java SDK. So, setup S3 bucket, Step function and RDS database as pre-requisites
 
 ### S3 Operations
 
