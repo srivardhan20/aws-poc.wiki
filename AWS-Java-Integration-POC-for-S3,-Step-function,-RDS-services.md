@@ -32,7 +32,11 @@ Execute Step function
 
 Perform CRUD SQL operations on RDS Table
 
-### Use case
+### Use cases
 
-In Karate Automation test suite, S3/Step function/RDS integration POCs can be used for validation. For example to kick start application using Execute Step function, to upload an application input file to S3, to verify if records are processed successfully by reading from DB
+In Karate Automation test suite, S3/Step function/RDS integration POCs can be used for validation. 
+For example ,
+1. If an application defined as a Step function, start the application using Execute Step function
+2. To upload an application input file to S3 bucket
+3. To verify if application processed records successfully by reading status from DB
 
